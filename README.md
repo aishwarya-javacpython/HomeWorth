@@ -111,3 +111,6 @@ Use GitHub Pages for the static `index.html` only. It is the easiest static host
 ### Local MySQL Workbench vs online database
 
 Your local Workbench database on your computer is not automatically available to a public Render website. For real online accounts and search history, the deployed Flask app must connect to an online MySQL database. You can still use Workbench as a client to inspect that hosted database if the database provider supplies a public connection endpoint and permits your IP address.
+## Live Website
+
+[Visit HomeWorth](https://homeworth-u8rl.onrender.com/)
